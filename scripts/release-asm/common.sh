@@ -26,6 +26,7 @@ trap 'gcloud storage objects update --no-temporary-hold gs://"${STABLE_VERSION_F
 
 prod_releases() {
   cat << EOF
+release 1.29
 release 1.30
 release 1.31
 release 1.32
@@ -36,6 +37,7 @@ CURRENT_RELEASE="$(prod_releases | tail -n 1)"; readonly CURRENT_RELEASE
 
 staging_releases() {
   cat << EOF
+staging 1.29
 staging 1.30
 staging 1.31
 staging 1.32
